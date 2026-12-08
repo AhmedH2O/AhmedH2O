@@ -1,8 +1,8 @@
-- 👋 Hi, I’m Ahmed Negm, Electronics and Communication Engineering Student
-- 👀 I’m interested in Python, Php, Javascript, C++, Sql, AWS, Azure, Ubuntu, CentOs.
-- 🌱 I’m currently learning Javascript, C++, AWS, CentOs.
-- 💞️ I’m looking to collaborate on Python or Php projects.
-- 📫 You can reach me At my website <a href="https://timetouse.com" >TimetoUse.com</a>
+- 👋 Hi, I’m Ahmed Negm, Embedded systems designer
+- 👀 I’m interested in Power electronics, stm32, first principle designs, ML, Iot, and Agriculture
+- 🌱 I’m currently learning power electronics and advanced embedded systems concepts, I have designed many successful circuits.
+- willing to co operate on electronic circuit design projects and sharing some of my own
+
 
 <!---
 AhmedH2O/AhmedH2O is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
