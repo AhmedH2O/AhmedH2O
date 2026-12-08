@@ -1,7 +1,5 @@
 ### Power Electronics & Embedded Systems
 
-I design and build power stages, PCB layouts, and bench test equipment—focusing on practical, reproducible hardware backed by real oscilloscope data.
+I love electronics, I enjoy hard problems, and I build stuff for fun. I mainly work on power electronics and embedded systems, and whenever possible I like going back to first principles—designing circuits from passive and discrete components rather than relying on pre-built modules. I'm committed to mastering the craft and sharing what I build and learn along the way.
 
 - **Current build:** [Power-L-Meter](https://github.com/YOUR_USERNAME/Power-L-Meter) — discrete 20A pulse tester for characterizing inductor saturation
-- **Focus areas:** DC-DC converters (bidirectional buck-boost, synchronous boost), gate drivers, magnetics, STM32 / Embedded C, PCB layout & PCBA
-- **Tools:** Altium, KiCad, LTspice, MATLAB/Simulink, STM32CubeIDE
